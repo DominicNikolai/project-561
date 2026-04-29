@@ -1,13 +1,12 @@
 @font-face {
-  font-family: "PPSupplyMono";
-  src: url("/assets/PPSupplyMono-Regular.ttf")
-    format("truetype");
+  font-family: 'PPSupplyMono';
+  src: url('/assets/PPSupplyMono-Regular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
 
 :root {
-  --font-primary: "PPSupplyMono", "Courier New", monospace;
+  --font-primary: 'PPSupplyMono', 'Courier New', monospace;
   --text-color: rgba(245, 245, 245, 0.9);
   --warm-off-black: #1a1917;
   --warm-off-white: #f8f5f2;
@@ -38,13 +37,13 @@ body {
 }
 
 body::before {
-  content: "";
+  content: '';
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url("/assets/noise.png");
+  background-image: url('/assets/noise.png');
   background-repeat: repeat;
   opacity: 0.08;
   z-index: 1000;
@@ -257,15 +256,15 @@ body::before {
 }
 
 .section-1 {
-  background-image: url("/assets/bg-blue.avif");
+  background-image: url('/assets/bg-blue.avif');
 }
 
 .section-2 {
-  background-image: url("/assets/bg-car.avif");
+  background-image: url('/assets/bg-car.avif');
 }
 
 .section-3 {
-  background-image: url("/assets/bg-3.avif");
+  background-image: url('/assets/bg-3.avif');
 }
 
 .geometric-background {
