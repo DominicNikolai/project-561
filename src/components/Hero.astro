@@ -161,7 +161,6 @@ import { baseUrl } from '@/utils/functions';
   import ScrollTrigger from 'gsap/ScrollTrigger';
   gsap.registerPlugin(ScrollTrigger);
   import Lenis from 'lenis';
-
   let startClickSound,
     preloaderSound,
     scrollSound1,
@@ -178,7 +177,6 @@ import { baseUrl } from '@/utils/functions';
     const circlesOutlineGroup = document.getElementById('circles-outline');
     const circlesFilledGroup = document.querySelector('#circles-filled > g');
     if (!gridLinesGroup || !circlesOutlineGroup || !circlesFilledGroup) return;
-
     const gridSpacing = 48;
     for (let i = 0; i <= 40; i++) {
       const vLine = document.createElementNS(
